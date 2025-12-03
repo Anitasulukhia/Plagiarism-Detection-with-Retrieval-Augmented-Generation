@@ -88,8 +88,3 @@ on the confidence points different approaches, these 4 functions produce
 
 Overall, there was no perfect setup. each choice traded off accuracy, speed, context size, and cost. you always have to give in something to gain
 something else. so, in the end, i chose everyhting to be something in the middle
-
-(my implementation works 100%, i guess because examples taken - leetcode questions are simpler then what people usually copy, so if 
-i changed the reference corpus to something more complex, with multiple classes ... it would definetly drop)
--- I wrote this earlier because i am stupid and i was embedding with actual code + title. title included directory - plagiat or not. so chunks
-and embeddings also included information about that. it was dumb and i fixed it. it works normally now i would say.
