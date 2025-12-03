@@ -1,0 +1,794 @@
+[
+  {
+    "file": "data/plagiarism/plagiat_1283.FindtheSmallestDivisorGivenaThreshold.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9141855239868164,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1338.ReduceArraySizetoTheHalf.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8216218948364258,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1329.SorttheMatrixDiagonally.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9218525886535645,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_116.PopulatingNextRightPointersinEachNode.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.817074716091156,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_671.SecondMinimumNodeInaBinaryTree.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.887427031993866,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_123.BestTimetoBuyandSellStockIII.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9273560047149658,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_605.CanPlaceFlowers.py",
+    "label": 1,
+    "pred_embed": false,
+    "conf_embed": 0.6768872737884521,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_667.BeautifulArrangementII.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7977586984634399,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_3.LongestSubstringWithoutRepeatingCharacters.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8155686855316162,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1345.JumpGameIV.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8249876499176025,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_771.JewelsandStones.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8266021013259888,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_BinaryTreeMaximumPathSum.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.923907458782196,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_432.AllOoneDataStructure.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8776139616966248,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_923.3SumWithMultiplicity.py",
+    "label": 1,
+    "pred_embed": false,
+    "conf_embed": 0.6342633962631226,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_145.BinaryTreePostorderTraversal.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9104869961738586,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1325.DeleteLeavesWithaGivenValue.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7372634410858154,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_449.SerializeandDeserializeBST.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9510543346405029,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_658.FindKClosestElements.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7863659262657166,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_2.AddTwoNumbers.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8275671005249023,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/non_plagiats/1_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.48790109157562256,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/13_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4277270436286926,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/18_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.45499294996261597,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/7_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5701910257339478,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/15_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4986553192138672,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/0_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4667621850967407,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/12_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5281191468238831,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/19_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5313511490821838,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/6_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.464599609375,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/14_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4467148184776306,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/3_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5312323570251465,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/11_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5524847507476807,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/5_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.48790109157562256,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/8_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5402660965919495,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/17_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4397919476032257,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/2_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.48790109157562256,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/10_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5761439204216003,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/4_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4189005494117737,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/9_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4705978035926819,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/16_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.42632442712783813,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/plagiarism/plagiat_1283.FindtheSmallestDivisorGivenaThreshold.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9141855239868164,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1338.ReduceArraySizetoTheHalf.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8216218948364258,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1329.SorttheMatrixDiagonally.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9218525886535645,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_116.PopulatingNextRightPointersinEachNode.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.817074716091156,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_671.SecondMinimumNodeInaBinaryTree.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.887427031993866,
+    "pred_rag": true,
+    "pred_hybrid": false,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_123.BestTimetoBuyandSellStockIII.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9273560047149658,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_605.CanPlaceFlowers.py",
+    "label": 1,
+    "pred_embed": false,
+    "conf_embed": 0.6768872737884521,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_667.BeautifulArrangementII.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7977586984634399,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_3.LongestSubstringWithoutRepeatingCharacters.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8155686855316162,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1345.JumpGameIV.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8249876499176025,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1283.FindtheSmallestDivisorGivenaThreshold.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9141855239868164,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1338.ReduceArraySizetoTheHalf.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8216218948364258,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1329.SorttheMatrixDiagonally.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9218525886535645,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_116.PopulatingNextRightPointersinEachNode.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.817074716091156,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_671.SecondMinimumNodeInaBinaryTree.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.887427031993866,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_123.BestTimetoBuyandSellStockIII.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9273560047149658,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_605.CanPlaceFlowers.py",
+    "label": 1,
+    "pred_embed": false,
+    "conf_embed": 0.6768872737884521,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_667.BeautifulArrangementII.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7977586984634399,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_3.LongestSubstringWithoutRepeatingCharacters.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8155686855316162,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1345.JumpGameIV.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8249876499176025,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_771.JewelsandStones.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8266021013259888,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_BinaryTreeMaximumPathSum.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.923907458782196,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_432.AllOoneDataStructure.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8776139616966248,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_923.3SumWithMultiplicity.py",
+    "label": 1,
+    "pred_embed": false,
+    "conf_embed": 0.6342633962631226,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_145.BinaryTreePostorderTraversal.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9104869961738586,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_1325.DeleteLeavesWithaGivenValue.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7372634410858154,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_449.SerializeandDeserializeBST.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.9510543346405029,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_658.FindKClosestElements.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.7863659262657166,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/plagiarism/plagiat_2.AddTwoNumbers.py",
+    "label": 1,
+    "pred_embed": true,
+    "conf_embed": 0.8275671005249023,
+    "pred_rag": true,
+    "pred_hybrid": true,
+    "pred_direct": true
+  },
+  {
+    "file": "data/non_plagiats/1_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.48790109157562256,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/13_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4277270436286926,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/18_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.45499294996261597,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/7_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5701910257339478,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/15_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4986553192138672,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/0_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4667621850967407,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/12_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5281191468238831,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/19_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5313511490821838,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/6_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.464599609375,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/14_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4467148184776306,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/3_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5312323570251465,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/11_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5524847507476807,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/5_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.48790109157562256,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/8_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5402660965919495,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/17_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4397919476032257,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/2_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.48790109157562256,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/10_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.5761439204216003,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/4_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4189005494117737,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/9_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.4705978035926819,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  },
+  {
+    "file": "data/non_plagiats/16_unique.py",
+    "label": 0,
+    "pred_embed": false,
+    "conf_embed": 0.42632442712783813,
+    "pred_rag": false,
+    "pred_hybrid": false,
+    "pred_direct": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_files": 19,
+  "num_chunks": 38,
+  "embedding_dim": 384,
+  "chunking": "function",
+  "paths": {
+    "corpus": "data/reference_corpus",
+    "indexes": "indexes"
+  }
+}

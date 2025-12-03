@@ -1,0 +1,230 @@
+[
+    {
+        "original": "671.SecondMinimumNodeInaBinaryTree.py",
+        "new": "16_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "1338.ReduceArraySizetoTheHalf.py",
+        "new": "plagiat_1338.ReduceArraySizetoTheHalf.py",
+        "description": "Refactored variable names, added a comment, streamlined frequency counting, and changed loop structure for clarity.",
+        "label": true
+    },
+    {
+        "original": "1283.FindtheSmallestDivisorGivenaThreshold.py",
+        "new": "5_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "2.AddTwoNumbers.py",
+        "new": "plagiat_2.AddTwoNumbers.py",
+        "description": "Renamed all functions and variables, refactored for-loop variables, migrated comments to function names, and made stylistic changes to disguise origin while preserving the original behavior exactly.",
+        "label": true
+    },
+    {
+        "original": "671.SecondMinimumNodeInaBinaryTree.py",
+        "new": "plagiat_671.SecondMinimumNodeInaBinaryTree.py",
+        "description": "Variable and method names were changed, inline comments added, and code style updated for clarity and disguise.",
+        "label": true
+    },
+    {
+        "original": "BinaryTreeMaximumPathSum.py",
+        "new": "plagiat_BinaryTreeMaximumPathSum.py",
+        "description": "Refactored variable and method names, simplified comments, and made minor stylistic changes while preserving the original algorithm.",
+        "label": true
+    },
+    {
+        "original": "1325.DeleteLeavesWithaGivenValue.py",
+        "new": "14_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "123.BestTimetoBuyandSellStockIII.py",
+        "new": "plagiat_123.BestTimetoBuyandSellStockIII.py",
+        "description": "Renamed variables to obfuscate logic, reordered variable definitions, and made use of string-based 'inf' to subtly alter style while maintaining original algorithm and output.",
+        "label": true
+    },
+    {
+        "original": "658.FindKClosestElements.py",
+        "new": "plagiat_658.FindKClosestElements.py",
+        "description": "Variables and helper method names were renamed, and formatting was adjusted for a more distinct appearance while retaining functionality.",
+        "label": true
+    },
+    {
+        "original": "1338.ReduceArraySizetoTheHalf.py",
+        "new": "1_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "1345.JumpGameIV.py",
+        "new": "plagiat_1345.JumpGameIV.py",
+        "description": "Variable and function names were changed, dict methods adapted, expanded comments, and some variable assignments reordered for disguise while retaining logic.",
+        "label": true
+    },
+    {
+        "original": "771.JewelsandStones.py",
+        "new": "plagiat_771.JewelsandStones.py",
+        "description": "Variable names were changed, comment styles were edited, and list comprehensions were slightly rephrased to obscure code similarity while keeping identical logic.",
+        "label": true
+    },
+    {
+        "original": "605.CanPlaceFlowers.py",
+        "new": "plagiat_605.CanPlaceFlowers.py",
+        "description": "Renamed variables and function, added buffer as a comment, and made stylistic adjustments while preserving logic and behavior.",
+        "label": true
+    },
+    {
+        "original": "1329.SorttheMatrixDiagonally.py",
+        "new": "plagiat_1329.SorttheMatrixDiagonally.py",
+        "description": "Refactored code by renaming methods and variables, altering comment phrasing, and restructuring loop variable usage while preserving logic.",
+        "label": true
+    },
+    {
+        "original": "449.SerializeandDeserializeBST.py",
+        "new": "10_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "2.AddTwoNumbers.py",
+        "new": "7_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "3.LongestSubstringWithoutRepeatingCharacters.py",
+        "new": "3_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "3.LongestSubstringWithoutRepeatingCharacters.py",
+        "new": "plagiat_3.LongestSubstringWithoutRepeatingCharacters.py",
+        "description": "Renamed variables and function, changed variable names for window pointers, and updated comments and style for variation.",
+        "label": true
+    },
+    {
+        "original": "771.JewelsandStones.py",
+        "new": "15_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "1345.JumpGameIV.py",
+        "new": "19_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "923.3SumWithMultiplicity.py",
+        "new": "18_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "449.SerializeandDeserializeBST.py",
+        "new": "plagiat_449.SerializeandDeserializeBST.py",
+        "description": "Variables and function names were changed, docstrings adjusted, and some logic lines reworded to disguise the code while maintaining its behavior.",
+        "label": true
+    },
+    {
+        "original": "116.PopulatingNextRightPointersinEachNode.py",
+        "new": "plagiat_116.PopulatingNextRightPointersinEachNode.py",
+        "description": "Variables and loop structure have been renamed and slightly reordered for clarity while retaining the original logic.",
+        "label": true
+    },
+    {
+        "original": "1329.SorttheMatrixDiagonally.py",
+        "new": "9_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "145.BinaryTreePostorderTraversal.py",
+        "new": "plagiat_145.BinaryTreePostorderTraversal.py",
+        "description": "Renamed variables and methods, updated parameter names, removed unnecessary return, and restyled the code for clarity while retaining the same logic.",
+        "label": true
+    },
+    {
+        "original": "145.BinaryTreePostorderTraversal.py",
+        "new": "4_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "605.CanPlaceFlowers.py",
+        "new": "12_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "667.BeautifulArrangementII.py",
+        "new": "8_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "BinaryTreeMaximumPathSum.py",
+        "new": "13_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "923.3SumWithMultiplicity.py",
+        "new": "plagiat_923.3SumWithMultiplicity.py",
+        "description": "Renamed variables and parameters, changed loop/index names, and revised some stylistic choices while maintaining all original logic.",
+        "label": true
+    },
+    {
+        "original": "658.FindKClosestElements.py",
+        "new": "11_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "1283.FindtheSmallestDivisorGivenaThreshold.py",
+        "new": "plagiat_1283.FindtheSmallestDivisorGivenaThreshold.py",
+        "description": "Variables and list comprehension were renamed and refactored; comments and small stylistic changes were added for disguise.",
+        "label": true
+    },
+    {
+        "original": "432.AllOoneDataStructure.py",
+        "new": "plagiat_432.AllOoneDataStructure.py",
+        "description": "Variable and function names were changed, key existence checking logic slightly refactored, and docstrings revised to create a plagiarism-like transformed version of the AllOne class.",
+        "label": true
+    },
+    {
+        "original": "1325.DeleteLeavesWithaGivenValue.py",
+        "new": "plagiat_1325.DeleteLeavesWithaGivenValue.py",
+        "description": "Renamed functions and variables, adjusted inline comments, and reordered logic for stylistic disguise while preserving functionality.",
+        "label": true
+    },
+    {
+        "original": "432.AllOoneDataStructure.py",
+        "new": "2_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "123.BestTimetoBuyandSellStockIII.py",
+        "new": "0_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    },
+    {
+        "original": "667.BeautifulArrangementII.py",
+        "new": "plagiat_667.BeautifulArrangementII.py",
+        "description": "Functionality remains unchanged, but the logic has been restructured to use two pointers and a single loop in place of the original index and visited set approach, with variable and comment renaming for disguise.",
+        "label": true
+    },
+    {
+        "original": "116.PopulatingNextRightPointersinEachNode.py",
+        "new": "6_unique.py",
+        "description": "Original clean code example (not plagiarized).",
+        "label": false
+    }
+]
